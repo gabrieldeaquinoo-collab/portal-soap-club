@@ -430,9 +430,11 @@ tbody td.desc{color:var(--rosa);font-weight:600}
 // ════════════════════════════════════════════════════════════════
 // CONFIGURAÇÃO
 // ════════════════════════════════════════════════════════════════
-const SUPABASE_URL      = 'https://bnzjmhtslfvkkwqmzcof.supabase.co';
-const SUPABASE_ANON_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImJuemptaHRzbGZ2a2t3cW16Y29mIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzU5MjcwNTYsImV4cCI6MjA5MTUwMzA1Nn0.rB8dKFYP7WRzBdBO7p_NCdNeIdnMxn4zItrpgc_pb1Q';
-const sb = window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
+const SUPABASE_URL = 'https://bnzjmhtslfvkkwqmzcof.supabase.co';
+// Chave publicável `default` (sb_publishable_...): pública por desenho, com os mesmos poderes
+// da antiga chave anônima. Trocada em dezembro/2026, antes de as chaves antigas pararem.
+const SUPABASE_PUBLISHABLE_KEY = 'sb_publishable_SUxTvy2R5HTre1txSPYJXg_My3HMPhN';
+const sb = window.supabase.createClient(SUPABASE_URL, SUPABASE_PUBLISHABLE_KEY);
 
 // Catálogo do banco (fonte única: repasse_config).
 // Unidade nova cadastrada lá aparece aqui sozinha — nada de editar este arquivo.
